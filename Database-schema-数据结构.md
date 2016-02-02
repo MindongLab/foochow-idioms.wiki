@@ -66,3 +66,12 @@ entity_source
     field_description
 }
 ```
+
+#entity_glyph 自造字信息
+```
+entity_glype
+{
+    field_ids
+    field_kanjivg
+}
+```
