@@ -1,18 +1,17 @@
-#API Specifications
-
-##/api/tag/<tagname>: 拥有<tagname>标签的所有句子
+#RESTful API
+##GET /api/tag/<tagname>: 拥有<tagname>标签的所有句子
 ###Response format:
 JSON array
 ```
 [<string>, <string>, ...]
 ```
-##/api/all/: 所有句子
+##GET /api/all/: 所有句子
 ###Response format:
 JSON array
 ```
 [<string>, <string>, ...]
 ```
-##/api/sentence/<sentence>: 熟语（句子）
+##GET /api/sentence/<sentence>: 熟语（句子）
 ###Response format:
 ```
 {
