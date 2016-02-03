@@ -4,6 +4,9 @@
 ```
 mongorestore -h dbhost -d foochowidioms
 ```
+
+Tip: 在本地可以用 MongoChef 编辑数据库。
+
 ## Set up API Server locally 在本地搭建 API 服务器
 API 服务器位于 ```server\api_server.py```
 
