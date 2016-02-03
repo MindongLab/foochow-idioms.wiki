@@ -69,7 +69,7 @@ entity_source
 
 #entity_glyph 自造字信息
 ```
-entity_glype
+entity_glyph
 {
     field_ids
     field_kanjivg
