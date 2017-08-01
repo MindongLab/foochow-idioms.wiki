@@ -23,6 +23,7 @@ API 服务器位于 ```server\api_server.py```
 前端页面文件根目录位于```www```文件夹中  
 ```
 cd www
+npm install
 bower install
 ```
 ### 进行前端代码编译
