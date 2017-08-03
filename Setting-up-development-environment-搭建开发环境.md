@@ -28,7 +28,5 @@ bower install
 ```
 ### 进行前端代码编译
 ```
-//前端代码编译分为生产环境与开发环境，选择其一进行编译
-npm run buildDev //build for development 开发环境(未压缩，便于debug)
-npm run buildPro //build for production 生产环境
+npm run build
 ```
