@@ -3,7 +3,7 @@
 
 在 `export` 目录下执行：
 ```
-mongorestore -h dbhost -d foochowidioms
+mongorestore -h localhost
 ```
 
 Tip: 在本地可以用 MongoChef 编辑数据库。
