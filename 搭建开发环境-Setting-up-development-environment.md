@@ -28,7 +28,7 @@ npm run build
 
 ## Without Docker
 
-### Set up MongoDB locally 在本地搭建 MongoDB
+### 在本地搭建 MongoDB Setting up MongoDB locally 
 1. 将 `export/dump` 目录下的文件导入 MongoDB:
 
 1. 在 `export` 目录下执行：
@@ -38,7 +38,7 @@ npm run build
 
 > Tip: 在本地可以用 MongoChef 编辑数据库。
 
-### Set up API Server locally 在本地搭建 API 服务器
+### 在本地搭建 API 服务器 Setting up API Server locally 
 API 服务器代码位于 `server\api_server.py`
 
 1. 安装依赖：
